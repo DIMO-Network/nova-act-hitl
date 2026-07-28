@@ -11,7 +11,7 @@ dependencies = [
     "boto3 >= 1.40.39",
     "botocore >= 1.40.39",
     "pydantic >= 2.10.6",
-    "bedrock-agentcore == 1.0.5",
+    "bedrock-agentcore == 1.18.1",
     "slack-bolt == 1.25.0",
     "jinja2 == 3.1.5",
     "amzn-nova-act-human-intervention-common"
